@@ -1,0 +1,37 @@
+{
+  "slug": "invoice-receipt-ocr-to-excel",
+  "product_name": "Zanpath Invoice & Receipt to CSV Extractor",
+  "product_name_zh": "Zanpath 发票与收据批量提取导出 Excel/CSV 工具",
+  "category": "Finance / Office",
+  "version": "1.1.0",
+  "exe_name": "ZanpathInvoiceExtractor.exe",
+  "exe_size_bytes": 23076350,
+  "exe_size_mb": 22.01,
+  "exe_sha256": "D683D64D603DF3BDDD1007F8D03CB6BB2BB80BEC0DD1D7C47D178DDB90325B3F",
+  "r2_download_url": "https://dl.zanpath.com/tools/invoice-receipt-ocr-to-excel/ZanpathInvoiceExtractor.exe",
+  "pricing": {
+    "one_time_usd": 29.0,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "invoice-extractor",
+    "receipt-parser",
+    "pdf-to-csv",
+    "bookkeeping-tools",
+    "offline-finance",
+    "windows-portable"
+  ]
+}
